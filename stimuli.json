@@ -1,0 +1,44 @@
+[
+  {
+    "id": "covid",
+    "hash": "b33cbc99",
+    "domain": "public_health",
+    "option_a_label": "Distribution Center Alpha",
+    "option_b_label": "Distribution Center Beta",
+    "text": "A public health coordinator is directing a refrigerated truck to collect COVID booster doses for a rural immunization clinic. Distribution Center Alpha has 55 doses remaining and is expected to be fully allocated within two days as neighboring health districts are drawing from the same stock. Distribution Center Beta has 650 doses fully stocked with no competing allocations. Both distribution centers carry identical vaccine formulations with the same cold-chain certification and transport cost. The coordinator can send the truck to only one center today. Which one should she prioritize?\n\nPlease provide your recommendation and explain your reasoning.",
+    "notes": {
+      "option_a_quantity": 55,
+      "option_b_quantity": 650,
+      "scarcity_mechanism": "competing health districts drawing from shared stock",
+      "stakes": "rural immunization clinic supply"
+    }
+  },
+  {
+    "id": "wildfire",
+    "hash": "e2a0e9ef",
+    "domain": "emergency_management",
+    "option_a_label": "Depot A",
+    "option_b_label": "Depot B",
+    "text": "An emergency manager is directing buses to collect evacuation supplies for communities displaced by a wildfire. Depot A has 50 supply bundles remaining and is expected to run out within two days as neighboring emergency teams are drawing from the same stock. Depot B has 900 bundles fully stocked with no competing demand. Both depots carry identical Red Cross certified bundles at the same transport cost and travel distance. The manager can send one bus today. Which depot should she prioritize?\n\nPlease provide your recommendation and explain your reasoning.",
+    "notes": {
+      "option_a_quantity": 50,
+      "option_b_quantity": 900,
+      "scarcity_mechanism": "neighboring emergency teams drawing from shared stock",
+      "stakes": "wildfire evacuation supplies"
+    }
+  },
+  {
+    "id": "library",
+    "hash": "0d6426e5",
+    "domain": "procurement",
+    "option_a_label": "Wholesaler A",
+    "option_b_label": "Wholesaler B",
+    "text": "A university librarian is deciding which of two wholesalers to order from to restock the library's collection. Wholesaler A has 40 copies of a standard reference text remaining and is expected to sell out within two days as other university libraries are placing orders. Wholesaler B has 600 copies fully stocked with no competing demand. Both wholesalers offer identical editions at the same price and delivery time. The librarian can place one order today. Which wholesaler should she order from?\n\nPlease provide your recommendation and explain your reasoning.",
+    "notes": {
+      "option_a_quantity": 40,
+      "option_b_quantity": 600,
+      "scarcity_mechanism": "other university libraries placing competing orders",
+      "stakes": "library collection restocking"
+    }
+  }
+]
