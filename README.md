@@ -187,6 +187,8 @@ includes:
 }
 ```
 
+The file additional_runs_v1_classifier.json includes other runs not included in the final analysis, but replicating the same patterns. This file needs to be reprocessed for reasoning_orientation due to an issue with the original classifier at the time the data were collected. We include the results here for anyone interested. 
+
 ---
 
 ## Key findings
